@@ -1,0 +1,23 @@
+Project Title: Phishing Email Detection Model
+
+Objective:
+To detect phishing emails using Machine Learning techniques.
+
+Tools Used:
+- Python
+- Pandas
+- Scikit-Learn
+- VS Code
+
+Algorithm:
+Multinomial Naive Bayes
+
+Features:
+- Email Text Analysis
+- TF-IDF Feature Extraction
+- Email Classification
+- Accuracy Measurement
+- Confusion Matrix
+
+Outcome:
+The model successfully classifies emails as Phishing or Safe with high accuracy.
